@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title><%= title %></title>
+    <link rel='stylesheet' href='/stylesheets/general.css' />
+    <link rel='stylesheet' href='/stylesheets/contacto.css' />
+  </head>
+  <body>
+    
+    <nav>
+      <a href="/" class="marca">
+        <img class="logotipo" src="https://cdn-icons-png.flaticon.com/512/2809/2809590.png" alt="Logo">
+        <span class="nombreweb">FILMIN</span>
+      </a>
+      <div class="enlaces">
+        <a href="/">Inicio</a>
+        <a href="/login" class="botonnav">Login</a>
+      </div>
+    </nav>
+
+    <main>
+      <div class="cajablanca gridcontacto">
+        
+        <div class="columnainfo">
+           <img class="imagenlateral" src="https://images.unsplash.com/photo-1596524430615-b46475ddff6e?q=80&w=800&auto=format&fit=crop" alt="Soporte">
+           <h2 class="tituloverde">Estamos aquí para ayudarte</h2>
+           <p class="textogris parraforlargo">
+             ¿Tienes problemas con tu colección? ¿No encuentras una película? Rellena el formulario y te responderemos lo antes posible.
+           </p>
+        </div>
+
+        <div>
+          <h2 class="titulosecundario">Contáctanos</h2>
+          
+          <form>
+            <div class="filadoble">
+              <div>
+                <label class="etiqueta">Nombre</label>
+                <input type="text" class="campotexto">
+              </div>
+              <div>
+                <label class="etiqueta">Apellido</label>
+                <input type="text" class="campotexto">
+              </div>
+            </div>
+
+            <label class="etiqueta">Usuario</label>
+            <input type="text" class="campotexto">
+
+            <label class="etiqueta">Email</label>
+            <input type="email" class="campotexto">
+
+            <label class="etiqueta">Mensaje</label>
+            <textarea rows="4" class="campotexto"></textarea>
+
+            <label class="textocheckbox">
+              <input type="checkbox"> Acepto las condiciones
+            </label>
+
+            <button type="button" class="botonverde" onclick="alert('Mensaje enviado')">Enviar Mensaje</button>
+          </form>
+        </div>
+
+      </div>
+    </main>
+
+    <footer>
+      <p>FILMIN © 202X. Todos los derechos reservados.</p>
+    </footer>
+  </body>
+</html>

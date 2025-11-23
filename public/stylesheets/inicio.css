@@ -1,0 +1,93 @@
+main {
+  max-width: 1400px; 
+}
+.cabecera {
+  width: 100%;
+  background-color: var(--fondoblanco);
+  padding: 80px 20px;
+  text-align: center;
+  border-bottom: 1px solid #E5E7EB;
+  margin-bottom: 50px;
+}
+
+.contenidocabecera {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.cabecera h1 {
+  font-size: 3.5rem;
+  color: var(--verdeprincipal);
+  margin-bottom: 20px;
+  line-height: 1.1;
+}
+
+.cabecera p {
+  font-size: 1.3rem;
+  color: var(--textogris);
+  margin-bottom: 40px;
+}
+
+.botonhero {
+  border-radius: 50px;
+  padding: 16px 45px;
+  width: auto;
+  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+  text-decoration: none;
+  display: inline-block;
+}
+
+.tituloseccion {
+  text-align: center;
+  margin-bottom: 40px;
+  color: var(--textooscuro);
+  font-size: 2rem;
+}
+
+.cartelera {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.fichapeli {
+  background-color: var(--fondoblanco);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+  border: 1px solid #E5E7EB;
+}
+
+.fichapeli:hover {
+  transform: translateY(-8px);
+  border-color: var(--verdesecundario);
+}
+
+.poster img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.infopeli {
+  padding: 20px;
+  text-align: center;
+}
+
+.infopeli h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .cartelera {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .cartelera {
+    grid-template-columns: 1fr;
+  }
+}

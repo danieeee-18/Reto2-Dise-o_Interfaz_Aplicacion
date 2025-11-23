@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title><%= title %></title>
+    <link rel='stylesheet' href='/stylesheets/general.css' />
+    <link rel='stylesheet' href='/stylesheets/login.css' />
+  </head>
+  <body>
+    
+    <nav>
+      <a href="/" class="marca">
+        <img class="logotipo" src="https://cdn-icons-png.flaticon.com/512/2809/2809590.png" alt="Logo">
+        <span class="nombreweb">FILMIN</span>
+      </a>
+      <div class="enlaces">
+        <a href="/">Inicio</a>
+        <a href="/contacto">Soporte</a>
+      </div>
+    </nav>
+
+    <main class="pantalla-dividida">
+      
+      <section class="lado-imagen">
+        </section>
+
+      <section class="lado-formulario">
+        <div class="contenedor-form">
+          <h2 class="titulo-login">Iniciar Sesión</h2>
+          
+          <form>
+            <label class="etiqueta">Email</label>
+            <input type="email" class="input-moderno" placeholder="dani@email.com">
+            
+            <label class="etiqueta">Contraseña</label>
+            <input type="password" class="input-moderno" placeholder="••••••••">
+            
+            <div class="opciones-extra">
+              <label class="check-recordar">
+                <input type="checkbox"> Recordar
+              </label>
+              <a href="#" class="enlace-olvido">Olvidaste la Contraseña?</a>
+            </div>
+
+            <button type="button" class="boton-largo" onclick="window.location.href='/'">Inicia Sesión</button>
+          </form>
+
+          <div class="redes-sociales">
+            <button class="boton-social">
+               <span>G</span> Log in with Google
+            </button>
+            <button class="boton-social">
+               <span></span> Log in with Apple
+            </button>
+          </div>
+          
+          <p class="pie-registro">
+            No tienes cuenta aún? <a href="#" class="enlace-registro">Regístrate</a>
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>FILMIN © 202X. Todos los derechos reservados.</p>
+    </footer>
+
+  </body>
+</html>
