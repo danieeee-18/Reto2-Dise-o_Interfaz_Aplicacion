@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "titulo": "Dune: Parte Dos",
+    "genero": "Ciencia Ficción",
+    "anio": 2024,
+    "director": "Denis Villeneuve",
+    "descripcion": "Paul Atreides se une a Chani y a los Fremen mientras busca venganza contra los conspiradores que destruyeron a su familia.",
+    "imagen": "https://image.tmdb.org/t/p/original/8b8R8l88Qje9dn9OE8PY05Nxl1X.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "Oppenheimer",
+    "genero": "Drama Histórico",
+    "anio": 2023,
+    "director": "Christopher Nolan",
+    "descripcion": "La historia del físico estadounidense J. Robert Oppenheimer y su papel en el desarrollo de la bomba atómica.",
+    "imagen": "https://image.tmdb.org/t/p/w500/ncKCQVXgk4BcQV6XbvesgZ2zLvZ.jpg"
+  },
+  {
+    "id": 3,
+    "titulo": "Spider-Man: Across the Spider-Verse",
+    "genero": "Animación",
+    "anio": 2023,
+    "director": "Joaquim Dos Santos",
+    "descripcion": "Miles Morales se catapulta a través del Multiverso, donde se encuentra con un equipo de Spider-Gente.",
+    "imagen": "https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg"
+  },
+  {
+    "id": 4,
+    "titulo": "Super Mario Bros: La Película",
+    "genero": "Animación",
+    "anio": 2023,
+    "director": "Aaron Horvath",
+    "descripcion": "Un fontanero llamado Mario viaja a través de un laberinto subterráneo con su hermano, Luigi, tratando de salvar a una princesa capturada.",
+    "imagen": "https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg"
+  },
+  {
+    "id": 5,
+    "titulo": "Avatar: El Sentido del Agua",
+    "genero": "Ciencia Ficción",
+    "anio": 2022,
+    "director": "James Cameron",
+    "descripcion": "Jake Sully vive con su nueva familia formada en el planeta Pandora hasta que una amenaza conocida regresa.",
+    "imagen": "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg"
+  },
+  {
+    "id": 6,
+    "titulo": "Top Gun: Maverick",
+    "genero": "Acción",
+    "anio": 2022,
+    "director": "Joseph Kosinski",
+    "descripcion": "Después de más de treinta años de servicio, Pete 'Maverick' Mitchell está donde pertenece, empujando los límites como un valiente piloto de prueba.",
+    "imagen": "https://image.tmdb.org/t/p/w500/62HCnUTziyWcpDaBO2i1DX17ljH.jpg"
+  }
+]

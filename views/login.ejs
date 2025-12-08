@@ -20,28 +20,33 @@
 
     <main class="pantalla-dividida">
       
-      <section class="lado-imagen">
-        </section>
+      <section class="lado-imagen"></section>
 
       <section class="lado-formulario">
         <div class="contenedor-form">
           <h2 class="titulo-login">Iniciar Sesión</h2>
           
-          <form>
-            <label class="etiqueta">Email</label>
-            <input type="email" class="input-moderno" placeholder="dani@email.com">
+          <% if (locals.error) { %>
+            <div class="alerta-error">
+                <%= error %>
+            </div>
+          <% } %>
+
+          <form action="/login" method="POST">
+            <label class="etiqueta" for="username">Usuario</label>
+            <input type="text" id="username" name="username" class="input-moderno" placeholder="Ej: usuario1" required>
             
-            <label class="etiqueta">Contraseña</label>
-            <input type="password" class="input-moderno" placeholder="••••••••">
+            <label class="etiqueta" for="password">Contraseña</label>
+            <input type="password" id="password" name="password" class="input-moderno" placeholder="••••••••" required>
             
             <div class="opciones-extra">
               <label class="check-recordar">
-                <input type="checkbox"> Recordar
+                 <input type="checkbox"> Recordar
               </label>
-              <a href="#" class="enlace-olvido">Olvidaste la Contraseña?</a>
+              <a href="#" class="enlace-olvido">¿Olvidaste la Contraseña?</a>
             </div>
 
-            <button type="button" class="boton-largo" onclick="window.location.href='/'">Inicia Sesión</button>
+            <button type="submit" class="boton-largo">Inicia Sesión</button>
           </form>
 
           <div class="redes-sociales">
@@ -54,7 +59,8 @@
           </div>
           
           <p class="pie-registro">
-            No tienes cuenta aún? <a href="#" class="enlace-registro">Regístrate</a>
+            ¿No tienes cuenta aún?
+            <a href="#" class="enlace-registro">Regístrate</a>
           </p>
         </div>
       </section>

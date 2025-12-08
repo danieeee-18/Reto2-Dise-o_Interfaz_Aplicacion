@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title><%= title %></title>
+    <link rel='stylesheet' href='/stylesheets/general.css' />
+    <link rel='stylesheet' href='/stylesheets/inicio.css' />
+  </head>
+  <body>
+    
+    <nav>
+      <a href="/" class="marca">
+        <img class="logotipo" src="https://cdn-icons-png.flaticon.com/512/2809/2809590.png" alt="Logo">
+        <span class="nombreweb">FILMIN</span>
+      </a>
+      <div class="enlaces">
+        <a href="/">Inicio</a>
+        <a href="/mis-peliculas" style="font-weight: 700; text-decoration: underline;">Mis Películas</a>
+        <a href="/contacto">Soporte</a>
+        
+        <span class="usuario-nav"><%= user.username %></span>
+        <a href="/logout" class="botonnav">Salir</a>
+      </div>
+    </nav>
+
+    <main>
+      <h2 class="tituloseccion">Mi Colección Personal</h2>
+
+      <section class="cartelera">
+        <% if (locals.copias && copias.length > 0) { %>
+            <% copias.forEach(function(copia) { %>
+                <article class="fichapeli">
+                  <a href="/copia/<%= copia.id_pelicula %>" class="enlace-oculto">
+                      <figure class="poster">
+                        <img src="<%= copia.imagen %>" alt="<%= copia.titulo %>">
+                      </figure>
+                      <div class="infopeli">
+                        <h3><%= copia.titulo %></h3>
+                        <p style="margin-top:5px; color: #6B7280; font-size:0.9em;"><%= copia.formato %></p>
+                      </div>
+                  </a>
+                </article>
+            <% }); %>
+        <% } else { %>
+            <div class="cajablanca" style="grid-column: 1 / -1; text-align: center;">
+                <h3>Tu colección está vacía</h3>
+                <p>Empieza a añadir películas para verlas aquí.</p>
+            </div>
+        <% } %>
+      </section>
+    </main>
+
+    <footer>
+      <p>FILMIN © 202X. Todos los derechos reservados.</p>
+    </footer>
+  </body>
+</html>

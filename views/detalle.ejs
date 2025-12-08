@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title><%= title %></title>
+    <link rel='stylesheet' href='/stylesheets/general.css' />
+    <link rel='stylesheet' href='/stylesheets/detalle.css' />
+  </head>
+  <body>
+    
+    <nav>
+      <a href="/" class="marca">
+        <img class="logotipo" src="https://cdn-icons-png.flaticon.com/512/2809/2809590.png" alt="Logo">
+        <span class="nombreweb">FILMIN</span>
+      </a>
+      <div class="enlaces">
+        <a href="/mis-peliculas">Mis Películas</a>
+        <a href="/logout" class="botonnav">Salir</a>
+      </div>
+    </nav>
+
+    <main>
+      <div class="cajablanca">
+        
+        <div class="contenedor-detalle">
+            <div class="detalle-poster">
+                <img src="<%= pelicula.imagen %>" alt="<%= pelicula.titulo %>">
+            </div>
+            
+            <div class="detalle-info">
+                <h1 class="titulo-detalle"><%= pelicula.titulo %></h1>
+                <p class="descripcion-detalle">
+                    <%= pelicula.descripcion %>
+                </p>
+
+                <div class="dato-fila">
+                    <span class="dato-label">Director</span>
+                    <span><%= pelicula.director %></span>
+                </div>
+                <div class="dato-fila">
+                    <span class="dato-label">Año</span>
+                    <span><%= pelicula.anio %></span>
+                </div>
+                <div class="dato-fila">
+                    <span class="dato-label">Género</span>
+                    <span><%= pelicula.genero %></span>
+                </div>
+
+                <% if (locals.copia) { %>
+                    <div class="box-copia">
+                        <h3>Tu Copia</h3>
+                        <p><strong>Formato:</strong> <%= copia.formato %></p>
+                        <p><strong>Estado:</strong> <%= copia.estado %></p>
+                        <p style="color:#666; font-size:0.9em; margin-top:10px;">ID Referencia: #<%= copia.id_copia %></p>
+                    </div>
+                <% } else { %>
+                    <div style="margin-top: 30px; padding: 20px; background-color: #fff3cd; border: 1px solid #ffeeba; border-radius: 8px; color: #856404;">
+                        <p>No tienes esta película en tu colección personal.</p>
+                    </div>
+                <% } %>
+
+                <div class="btn-volver-container">
+                    <a href="/" class="botonverde" style="width: auto; margin-right: 10px; background-color: #6B7280;">
+                        Inicio
+                    </a>
+                    <a href="/mis-peliculas" class="botonverde" style="width: auto;">
+                        Mi Colección
+                    </a>
+                </div>
+            </div>
+        </div>
+
+      </div>
+    </main>
+
+    <footer>
+      <p>FILMIN © 202X. Todos los derechos reservados.</p>
+    </footer>
+  </body>
+</html>

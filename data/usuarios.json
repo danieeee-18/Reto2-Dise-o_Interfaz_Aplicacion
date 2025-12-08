@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "username": "usuario1",
+    "password": "123",
+    "copias": [
+      { "id_copia": 101, "id_pelicula": 1, "formato": "Blu-ray", "estado": "Excelente" },
+      { "id_copia": 102, "id_pelicula": 2, "formato": "DVD", "estado": "Bueno" }
+    ]
+  },
+  {
+    "id": 2,
+    "username": "admin",
+    "password": "admin",
+    "copias": [
+      { "id_copia": 103, "id_pelicula": 3, "formato": "Digital", "estado": "N/A" }
+    ]
+  },
+  
+  {
+    "id": 1,
+    "username": "usuario1",
+    "password": "123",
+    "copias": [
+      { "id_copia": 101, "id_pelicula": 1, "formato": "Blu-ray 4K", "estado": "Precintado" },
+      { "id_copia": 102, "id_pelicula": 4, "formato": "Digital", "estado": "N/A" },
+      { "id_copia": 103, "id_pelicula": 6, "formato": "DVD", "estado": "Usado" }
+    ]
+  }
+]
